@@ -1,1 +1,11 @@
 # PYTHON-ACTIVITY-BASED-LEARNING-PROJECTS
+Project 1:"https://github.com/jyothikayarr-star/PROJECT1.git",
+Project 2:"https://github.com/jyothikayarr-star/PROJECT2.git",
+Project 3:"https://github.com/jyothikayarr-star/PROJECT3.git",
+Project 4:"https://github.com/jyothikayarr-star/PROJECT4.git",
+Project 5:"https://github.com/jyothikayarr-star/PROJECT5.git",
+Project 6:"https://github.com/jyothikayarr-star/PROJECT6.git",
+Project 7:"https://github.com/jyothikayarr-star/PROJECT-7.git",
+Project 8:"https://github.com/jyothikayarr-star/PROJECT8.git",
+Project 9:"https://github.com/jyothikayarr-star/PROJECT9.git",
+Project 10:"https://github.com/jyothikayarr-star/PROJECT-10.git".
